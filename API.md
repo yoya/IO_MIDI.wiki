@@ -16,7 +16,7 @@
 
 | プロパティ | 内容 |
 |---|---|
-| `header` | MThd のチャンク ([[設計|Design]] の「データの持ち方」) |
+| `header` | MThd のチャンク ([設計](https://github.com/yoya/IO_MIDI/wiki/Design) の「データの持ち方」) |
 | `tracks` | MTrk のチャンクの配列 |
 | `xfinfo` / `xfkaraoke` | XFIH / XFKM のチャンク (無ければ `null`) |
 | `unknown_chunks` | 知らない種類のチャンクの配列 |

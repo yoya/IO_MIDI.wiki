@@ -74,7 +74,7 @@ Tracks:
         ControllerType: 
 ```
 
-Note On と Note Off の数が違うときは `NoteOnCount` と `NoteOffCount` を分けて表示します。
+Note On と Note Off の数が違うときは `NoteOnCount` と `NoteOffCount` を分けて表示します。強さ 0 の Note On は Note Off として数えます。MThd が無いファイルでは `Header: (none)` と表示します。
 
 ## midilyric.php
 

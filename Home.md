@@ -45,6 +45,7 @@ composer を使わない場合は、IO_MIDI と IO_Bit の `IO` を PHP の incl
 | [利用方](https://github.com/yoya/IO_MIDI/wiki/Usage) | 読む・ダンプする・書き換えて書き戻す・イベントを消す・新しく作るコード例 |
 | [機能](https://github.com/yoya/IO_MIDI/wiki/API) | クラスごとのプロパティとメソッドの一覧 |
 | [サンプル一覧](https://github.com/yoya/IO_MIDI/wiki/Samples) | `sample/` のスクリプトの使い方 |
+| [SMF 形式](https://github.com/yoya/IO_MIDI/wiki/Format) | SMF の構造の解説 (入門から実務まで、図付き) |
 
 # テスト
 

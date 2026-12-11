@@ -192,14 +192,14 @@ IO_MIDI は読むときにランニングステータスを展開し、`build(ar
 
 | 番号 | 標準イベント | 仕様上の意味 |
 |---|---|---|
-| 0x00 | Sequence Number | フォーマット 0/1 でトラックのシーケンス番号を記録 (2 バイト) |
+| 0x00 | Sequence Number | シーケンス番号を記録 (2 バイト) |
 | 0x01–0x07 | Text / Copyright / Track Name / Instrument Name / Lyric / Marker / Cue Point | 長さ付きテキスト。ファイル全体・トラック・歌詞・同期位置などの説明 |
 | 0x20 | MIDI Channel Prefix | 後続の meta / SysEx イベントが属する 0–15 のチャンネル |
 | 0x21 | MIDI Port Prefix | 後続イベントが属する MIDI ポート番号 |
 | 0x2F | End of Track | その MTrk の終端。データ長 0 |
 | 0x51 | Set Tempo | 4 分音符 1 拍の長さをマイクロ秒で示す 24 ビット値 |
 | 0x54 | SMPTE Offset | トラックの開始位置を SMPTE 時:分:秒:フレーム:サブフレームで示す |
-| 0x58 | Time Signature | 分子、分母の 2 の指数、メトロノーム間隔、4 分音符あたりの MIDI clocks |
+| 0x58 | Time Signature | 分子、分母の 2 の指数、メトロノーム間隔、4 分音符あたりの記譜上の 32 分音符数 |
 | 0x59 | Key Signature | 五度圏上の調号と長調/短調の別 |
 | 0x7F | Sequencer-Specific | シーケンサ製品固有のデータ |
 
@@ -276,6 +276,23 @@ SMF を読むプログラムでは、次の点に気を付けます。
 MThd, MTrk, XFIH, XFKM を読み、知らないチャンクはそのまま持ちます。何も変えなければ build で元と同じバイト列に戻ります。
 SMPTE の時間単位は `DivisionFlag` と `Division` に分けるだけで、フレーム数とティック数には分けません。
 そのほかの制限は [[設計|Design]] の「既知の制限」にあります。
+
+## F7 がイベント種別と SysEx 終端の両方に現れる
+
+`format0.mid` には、デルタタイムを除いて `F0 03 43 10 4C` と `F7 02 00 F7` の 2 イベントがある。前半は F0 イベント、長さ 3、データ `43 10 4C`。後半の先頭 F7 は SMF 側の継続イベントで、長さ 2 のデータは `00 F7`。MIDI ケーブルへ送るメッセージに組み直すと `F0 43 10 4C 00 F7` の 6 バイトになる。
+
+同じ値 F7 でも、イベントの先頭にあるか、長さ付きデータの内側にあるかで役割が変わる。未完の SysEx がない位置の F7 イベントには escape として任意の送信バイト列を運ぶ用法もある。
+
+```mermaid
+flowchart TD
+A["F0 03 とデータ 3 バイト"] --> B["F0 43 10 4C を送信"]
+B --> C["SysEx が開いた状態"]
+D["F7 02 とデータ 2 バイト"] --> E["00 F7 を送信"]
+C --> E
+E --> F["最後の F7 で終了"]
+```
+
+[テストデータ生成コード](https://github.com/yoya/IO_MIDI/blob/master/tests/data/make.php) · [テストの期待値](https://github.com/yoya/IO_MIDI/blob/master/tests/run.php)
 
 ## 仕様
 

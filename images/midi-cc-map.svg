@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" style="white-space:pre" viewBox="0 0 820 392" width="820" height="392" font-family="sans-serif" font-size="12">
+  <rect width="820" height="392" fill="#fff"/>
+  <text x="20" y="26" font-size="15" font-weight="bold" fill="#222">コントロールチェンジの番号 0〜127</text>
+  <text x="20" y="46" fill="#666" font-size="11">行の見出しに列の番号を足すと番号 (10 進)</text>
+  <text x="82.0" y="70" text-anchor="middle" fill="#666" font-family="monospace" font-size="11">+0</text>
+  <text x="126.0" y="70" text-anchor="middle" fill="#666" font-family="monospace" font-size="11">+1</text>
+  <text x="170.0" y="70" text-anchor="middle" fill="#666" font-family="monospace" font-size="11">+2</text>
+  <text x="214.0" y="70" text-anchor="middle" fill="#666" font-family="monospace" font-size="11">+3</text>
+  <text x="258.0" y="70" text-anchor="middle" fill="#666" font-family="monospace" font-size="11">+4</text>
+  <text x="302.0" y="70" text-anchor="middle" fill="#666" font-family="monospace" font-size="11">+5</text>
+  <text x="346.0" y="70" text-anchor="middle" fill="#666" font-family="monospace" font-size="11">+6</text>
+  <text x="390.0" y="70" text-anchor="middle" fill="#666" font-family="monospace" font-size="11">+7</text>
+  <text x="434.0" y="70" text-anchor="middle" fill="#666" font-family="monospace" font-size="11">+8</text>
+  <text x="478.0" y="70" text-anchor="middle" fill="#666" font-family="monospace" font-size="11">+9</text>
+  <text x="522.0" y="70" text-anchor="middle" fill="#666" font-family="monospace" font-size="11">+10</text>
+  <text x="566.0" y="70" text-anchor="middle" fill="#666" font-family="monospace" font-size="11">+11</text>
+  <text x="610.0" y="70" text-anchor="middle" fill="#666" font-family="monospace" font-size="11">+12</text>
+  <text x="654.0" y="70" text-anchor="middle" fill="#666" font-family="monospace" font-size="11">+13</text>
+  <text x="698.0" y="70" text-anchor="middle" fill="#666" font-family="monospace" font-size="11">+14</text>
+  <text x="742.0" y="70" text-anchor="middle" fill="#666" font-family="monospace" font-size="11">+15</text>
+  <text x="52" y="95" text-anchor="end" fill="#666" font-family="monospace" font-size="11">0</text>
+  <rect x="60" y="78" width="44" height="26" fill="#cfe3ff" stroke="#999" stroke-width="0.5"/>
+  <text x="82.0" y="95" text-anchor="middle" fill="#222" font-size="10">Bank</text>
+  <rect x="104" y="78" width="44" height="26" fill="#cfe3ff" stroke="#999" stroke-width="0.5"/>
+  <text x="126.0" y="95" text-anchor="middle" fill="#222" font-size="10">Mod</text>
+  <rect x="148" y="78" width="44" height="26" fill="#cfe3ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="192" y="78" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="236" y="78" width="44" height="26" fill="#cfe3ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="280" y="78" width="44" height="26" fill="#cfe3ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="324" y="78" width="44" height="26" fill="#cfe3ff" stroke="#999" stroke-width="0.5"/>
+  <text x="346.0" y="95" text-anchor="middle" fill="#222" font-size="10">Data</text>
+  <rect x="368" y="78" width="44" height="26" fill="#cfe3ff" stroke="#999" stroke-width="0.5"/>
+  <text x="390.0" y="95" text-anchor="middle" fill="#222" font-size="10">Vol</text>
+  <rect x="412" y="78" width="44" height="26" fill="#cfe3ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="456" y="78" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="500" y="78" width="44" height="26" fill="#cfe3ff" stroke="#999" stroke-width="0.5"/>
+  <text x="522.0" y="95" text-anchor="middle" fill="#222" font-size="10">Pan</text>
+  <rect x="544" y="78" width="44" height="26" fill="#cfe3ff" stroke="#999" stroke-width="0.5"/>
+  <text x="566.0" y="95" text-anchor="middle" fill="#222" font-size="10">Expr</text>
+  <rect x="588" y="78" width="44" height="26" fill="#cfe3ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="632" y="78" width="44" height="26" fill="#cfe3ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="676" y="78" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="720" y="78" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <text x="52" y="121" text-anchor="end" fill="#666" font-family="monospace" font-size="11">16</text>
+  <rect x="60" y="104" width="44" height="26" fill="#cfe3ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="104" y="104" width="44" height="26" fill="#cfe3ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="148" y="104" width="44" height="26" fill="#cfe3ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="192" y="104" width="44" height="26" fill="#cfe3ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="236" y="104" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="280" y="104" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="324" y="104" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="368" y="104" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="412" y="104" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="456" y="104" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="500" y="104" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="544" y="104" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="588" y="104" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="632" y="104" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="676" y="104" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="720" y="104" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <text x="52" y="147" text-anchor="end" fill="#666" font-family="monospace" font-size="11">32</text>
+  <rect x="60" y="130" width="44" height="26" fill="#e6f0ff" stroke="#999" stroke-width="0.5"/>
+  <text x="82.0" y="147" text-anchor="middle" fill="#222" font-size="10">BankL</text>
+  <rect x="104" y="130" width="44" height="26" fill="#e6f0ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="148" y="130" width="44" height="26" fill="#e6f0ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="192" y="130" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="236" y="130" width="44" height="26" fill="#e6f0ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="280" y="130" width="44" height="26" fill="#e6f0ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="324" y="130" width="44" height="26" fill="#e6f0ff" stroke="#999" stroke-width="0.5"/>
+  <text x="346.0" y="147" text-anchor="middle" fill="#222" font-size="10">DataL</text>
+  <rect x="368" y="130" width="44" height="26" fill="#e6f0ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="412" y="130" width="44" height="26" fill="#e6f0ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="456" y="130" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="500" y="130" width="44" height="26" fill="#e6f0ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="544" y="130" width="44" height="26" fill="#e6f0ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="588" y="130" width="44" height="26" fill="#e6f0ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="632" y="130" width="44" height="26" fill="#e6f0ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="676" y="130" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="720" y="130" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <text x="52" y="173" text-anchor="end" fill="#666" font-family="monospace" font-size="11">48</text>
+  <rect x="60" y="156" width="44" height="26" fill="#e6f0ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="104" y="156" width="44" height="26" fill="#e6f0ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="148" y="156" width="44" height="26" fill="#e6f0ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="192" y="156" width="44" height="26" fill="#e6f0ff" stroke="#999" stroke-width="0.5"/>
+  <rect x="236" y="156" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="280" y="156" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="324" y="156" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="368" y="156" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="412" y="156" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="456" y="156" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="500" y="156" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="544" y="156" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="588" y="156" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="632" y="156" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="676" y="156" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="720" y="156" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <text x="52" y="199" text-anchor="end" fill="#666" font-family="monospace" font-size="11">64</text>
+  <rect x="60" y="182" width="44" height="26" fill="#ffe8c2" stroke="#999" stroke-width="0.5"/>
+  <text x="82.0" y="199" text-anchor="middle" fill="#222" font-size="10">Damp</text>
+  <rect x="104" y="182" width="44" height="26" fill="#ffe8c2" stroke="#999" stroke-width="0.5"/>
+  <rect x="148" y="182" width="44" height="26" fill="#ffe8c2" stroke="#999" stroke-width="0.5"/>
+  <rect x="192" y="182" width="44" height="26" fill="#ffe8c2" stroke="#999" stroke-width="0.5"/>
+  <rect x="236" y="182" width="44" height="26" fill="#ffe8c2" stroke="#999" stroke-width="0.5"/>
+  <rect x="280" y="182" width="44" height="26" fill="#ffe8c2" stroke="#999" stroke-width="0.5"/>
+  <rect x="324" y="182" width="44" height="26" fill="#e6f5e6" stroke="#999" stroke-width="0.5"/>
+  <rect x="368" y="182" width="44" height="26" fill="#e6f5e6" stroke="#999" stroke-width="0.5"/>
+  <rect x="412" y="182" width="44" height="26" fill="#e6f5e6" stroke="#999" stroke-width="0.5"/>
+  <rect x="456" y="182" width="44" height="26" fill="#e6f5e6" stroke="#999" stroke-width="0.5"/>
+  <rect x="500" y="182" width="44" height="26" fill="#e6f5e6" stroke="#999" stroke-width="0.5"/>
+  <rect x="544" y="182" width="44" height="26" fill="#e6f5e6" stroke="#999" stroke-width="0.5"/>
+  <rect x="588" y="182" width="44" height="26" fill="#e6f5e6" stroke="#999" stroke-width="0.5"/>
+  <rect x="632" y="182" width="44" height="26" fill="#e6f5e6" stroke="#999" stroke-width="0.5"/>
+  <rect x="676" y="182" width="44" height="26" fill="#e6f5e6" stroke="#999" stroke-width="0.5"/>
+  <rect x="720" y="182" width="44" height="26" fill="#e6f5e6" stroke="#999" stroke-width="0.5"/>
+  <text x="52" y="225" text-anchor="end" fill="#666" font-family="monospace" font-size="11">80</text>
+  <rect x="60" y="208" width="44" height="26" fill="#e6f5e6" stroke="#999" stroke-width="0.5"/>
+  <rect x="104" y="208" width="44" height="26" fill="#e6f5e6" stroke="#999" stroke-width="0.5"/>
+  <rect x="148" y="208" width="44" height="26" fill="#e6f5e6" stroke="#999" stroke-width="0.5"/>
+  <rect x="192" y="208" width="44" height="26" fill="#e6f5e6" stroke="#999" stroke-width="0.5"/>
+  <rect x="236" y="208" width="44" height="26" fill="#e6f5e6" stroke="#999" stroke-width="0.5"/>
+  <text x="258.0" y="225" text-anchor="middle" fill="#222" font-size="10">Porta</text>
+  <rect x="280" y="208" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="324" y="208" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="368" y="208" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="412" y="208" width="44" height="26" fill="#e6f5e6" stroke="#999" stroke-width="0.5"/>
+  <text x="434.0" y="225" text-anchor="middle" fill="#222" font-size="10">HRV</text>
+  <rect x="456" y="208" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="500" y="208" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="544" y="208" width="44" height="26" fill="#e6f5e6" stroke="#999" stroke-width="0.5"/>
+  <text x="566.0" y="225" text-anchor="middle" fill="#222" font-size="10">Rev</text>
+  <rect x="588" y="208" width="44" height="26" fill="#e6f5e6" stroke="#999" stroke-width="0.5"/>
+  <rect x="632" y="208" width="44" height="26" fill="#e6f5e6" stroke="#999" stroke-width="0.5"/>
+  <text x="654.0" y="225" text-anchor="middle" fill="#222" font-size="10">Cho</text>
+  <rect x="676" y="208" width="44" height="26" fill="#e6f5e6" stroke="#999" stroke-width="0.5"/>
+  <rect x="720" y="208" width="44" height="26" fill="#e6f5e6" stroke="#999" stroke-width="0.5"/>
+  <text x="52" y="251" text-anchor="end" fill="#666" font-family="monospace" font-size="11">96</text>
+  <rect x="60" y="234" width="44" height="26" fill="#e3d6ff" stroke="#999" stroke-width="0.5"/>
+  <text x="82.0" y="251" text-anchor="middle" fill="#222" font-size="10">Inc</text>
+  <rect x="104" y="234" width="44" height="26" fill="#e3d6ff" stroke="#999" stroke-width="0.5"/>
+  <text x="126.0" y="251" text-anchor="middle" fill="#222" font-size="10">Dec</text>
+  <rect x="148" y="234" width="44" height="26" fill="#e3d6ff" stroke="#999" stroke-width="0.5"/>
+  <text x="170.0" y="251" text-anchor="middle" fill="#222" font-size="10">NRPNL</text>
+  <rect x="192" y="234" width="44" height="26" fill="#e3d6ff" stroke="#999" stroke-width="0.5"/>
+  <text x="214.0" y="251" text-anchor="middle" fill="#222" font-size="10">NRPNM</text>
+  <rect x="236" y="234" width="44" height="26" fill="#e3d6ff" stroke="#999" stroke-width="0.5"/>
+  <text x="258.0" y="251" text-anchor="middle" fill="#222" font-size="10">RPNL</text>
+  <rect x="280" y="234" width="44" height="26" fill="#e3d6ff" stroke="#999" stroke-width="0.5"/>
+  <text x="302.0" y="251" text-anchor="middle" fill="#222" font-size="10">RPNM</text>
+  <rect x="324" y="234" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="368" y="234" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="412" y="234" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="456" y="234" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="500" y="234" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="544" y="234" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="588" y="234" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="632" y="234" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="676" y="234" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="720" y="234" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <text x="52" y="277" text-anchor="end" fill="#666" font-family="monospace" font-size="11">112</text>
+  <rect x="60" y="260" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="104" y="260" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="148" y="260" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="192" y="260" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="236" y="260" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="280" y="260" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="324" y="260" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="368" y="260" width="44" height="26" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+  <rect x="412" y="260" width="44" height="26" fill="#ffd6d6" stroke="#999" stroke-width="0.5"/>
+  <text x="434.0" y="277" text-anchor="middle" fill="#222" font-size="10">ASO</text>
+  <rect x="456" y="260" width="44" height="26" fill="#ffd6d6" stroke="#999" stroke-width="0.5"/>
+  <text x="478.0" y="277" text-anchor="middle" fill="#222" font-size="10">RAC</text>
+  <rect x="500" y="260" width="44" height="26" fill="#ffd6d6" stroke="#999" stroke-width="0.5"/>
+  <text x="522.0" y="277" text-anchor="middle" fill="#222" font-size="10">Local</text>
+  <rect x="544" y="260" width="44" height="26" fill="#ffd6d6" stroke="#999" stroke-width="0.5"/>
+  <text x="566.0" y="277" text-anchor="middle" fill="#222" font-size="10">ANO</text>
+  <rect x="588" y="260" width="44" height="26" fill="#ffd6d6" stroke="#999" stroke-width="0.5"/>
+  <text x="610.0" y="277" text-anchor="middle" fill="#222" font-size="10">OmOff</text>
+  <rect x="632" y="260" width="44" height="26" fill="#ffd6d6" stroke="#999" stroke-width="0.5"/>
+  <text x="654.0" y="277" text-anchor="middle" fill="#222" font-size="10">OmOn</text>
+  <rect x="676" y="260" width="44" height="26" fill="#ffd6d6" stroke="#999" stroke-width="0.5"/>
+  <text x="698.0" y="277" text-anchor="middle" fill="#222" font-size="10">Mono</text>
+  <rect x="720" y="260" width="44" height="26" fill="#ffd6d6" stroke="#999" stroke-width="0.5"/>
+  <text x="742.0" y="277" text-anchor="middle" fill="#222" font-size="10">Poly</text>
+  <rect x="20" y="299" width="14" height="14" fill="#cfe3ff" stroke="#999"/>
+  <text x="40" y="310" fill="#333">0〜31 MSB</text>
+  <rect x="285" y="299" width="14" height="14" fill="#e6f0ff" stroke="#999"/>
+  <text x="305" y="310" fill="#333">32〜63 LSB (0〜31 に対応)</text>
+  <rect x="550" y="299" width="14" height="14" fill="#ffe8c2" stroke="#999"/>
+  <text x="570" y="310" fill="#333">64〜69 スイッチ (63 以下でオフ)</text>
+  <rect x="20" y="321" width="14" height="14" fill="#e6f5e6" stroke="#999"/>
+  <text x="40" y="332" fill="#333">70〜95 サウンド・汎用・エフェクトなど</text>
+  <rect x="285" y="321" width="14" height="14" fill="#e3d6ff" stroke="#999"/>
+  <text x="305" y="332" fill="#333">96〜101 データ増減・NRPN・RPN</text>
+  <rect x="550" y="321" width="14" height="14" fill="#ffd6d6" stroke="#999"/>
+  <text x="570" y="332" fill="#333">120〜127 チャンネルモード</text>
+  <rect x="20" y="343" width="14" height="14" fill="#ffffff" stroke="#999"/>
+  <text x="40" y="354" fill="#333">未定義</text>
+</svg>

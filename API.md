@@ -11,8 +11,8 @@
 | `parse($mididata)` | SMF のデータを読み、プロパティに入れる。不正なステータスなどでは `Exception` |
 | `build($opts = array())` | プロパティから SMF のデータを作って返す。`$opts['runningstatus']` が真ならランニングステータスを使う |
 | `dump($opts = array())` | 構造を表示する。`$opts` のキーは `hexdump` (16 進ダンプ)、`verbose` (`_` で始まるキーも)、`measure` (小節の区切り) |
-| `getVaribleLengthValue($reader)` | 可変長の数値を `IO_Bit` から読む |
-| `putVaribleLengthValue($writer, $value)` | 可変長の数値を `IO_Bit` に書く (0 以下は 0) |
+| `getVaribleLengthValue($reader)` | 可変長の数値を `IO_Bit` から読む (4 バイトを超えると例外) |
+| `putVaribleLengthValue($writer, $value)` | 可変長の数値を `IO_Bit` に書く (0 以下は 0。0x0FFFFFFF を超えると例外) |
 
 | プロパティ | 内容 |
 |---|---|

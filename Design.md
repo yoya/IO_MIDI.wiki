@@ -80,6 +80,7 @@
 ## 可変長の数値
 
 デルタタイムや長さの可変長の数値 (7 ビットずつ、続きがあれば最上位ビットが 1) は `getVaribleLengthValue()` / `putVaribleLengthValue()` で読み書きします。
+SMF の決まりどおり 4 バイト (0x0FFFFFFF) までで、`getVaribleLengthValue()` はそれより長いと、`putVaribleLengthValue()` は 0x0FFFFFFF を超える値で例外を投げます。
 `putVaribleLengthValue()` は 0 以下の値を 0 として書きます。
 
 ## ダンプ
